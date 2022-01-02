@@ -1,13 +1,14 @@
 Welcome to the After-Cake wiki!
-
+*****************************************************
 AS OF 1/2/22 UPLOADS WORKING COMPONENTS INCLUDE: 
-    - LOGIN (WITH PREPOPULATED TEST UER)
-    - FRIEND PAGE SHOWS ALL FRIENDS IN DATABASE
-    - GIFT PAGE SHOWS ALL GIFTS IN DATABASE
-    - LOGOUT GOES BACK TO LOGIN SCREEN
-
-//TODO - 1/2/22
-
+*****************************************************
+    1) LOGIN (WITH PREPOPULATED TEST USER)
+    2) FRIEND PAGE SHOWS ALL FRIENDS IN DATABASE
+    3) GIFT PAGE SHOWS ALL GIFTS IN DATABASE
+    4)  LOGOUT GOES BACK TO LOGIN SCREEN
+**********************************************
+           //TODO - 1/2/22
+**********************************************
 ********************************************************************************************************************************
                                                     DATABASE UPDATES
 ********************************************************************************************************************************
@@ -24,12 +25,13 @@ AS OF 1/2/22 UPLOADS WORKING COMPONENTS INCLUDE:
                        ***********************
                        * SIGNUP/SIGNIN STUFF *
                        ***********************
-     4) ADD SIGNUP BUTTON WHICH ADDS USER TO DATABASE, AND AUTHENITCATES USER TO ENSURE EMAIL/USERNAME ISN'T ALREADY TAKEN
+     4) AUTHENITCATE USER SINGUP TO ENSURE EMAIL/USERNAME ISN'T ALREADY IN DATABASE
+     5) CONFIRM PASSWORD WHEN SIGNING UP
      5) AUTHENTICATE USERS FROM DATABASE WHEN SIGNING IN
-     6) ADD SEARCHING FOR FRIENDS AND GIFTS
                        ***************************
                        * PAGE ORGANIZATION STUFF *
                        ***************************
+     6) ADD SEARCHING FOR FRIENDS AND GIFTS
      7) ORGANIZE FRIENDS PAGE TO DISPLAY FRIENDS IN ORDER OF UPCOMING BIRTHDAYS
      8) ADD COUNTDOWN FEATURE TO FRINEDS' BIRTHDAYS 
            A) ON FRIENDS PAGE ONLY SHOW COUNTDOWN FOR NEXT FRIEND'S BIRTHDAY
